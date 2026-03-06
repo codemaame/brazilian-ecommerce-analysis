@@ -1,95 +1,87 @@
 # Brazilian E-Commerce Analysis
 
-This project explores the Brazilian Olist e-commerce dataset to understand operational performance and customer purchasing behavior. The analysis focuses on delivery efficiency, seller performance, product characteristics, and customer segmentation using Python-based data analysis and clustering techniques.
+Exploratory data analysis and customer segmentation of the Brazilian Olist e-commerce dataset.  
+This project examines delivery performance, product logistics, seller behavior, and customer purchasing patterns using Python, Pandas, and clustering techniques.
 
 ---
 
-## Project Objectives
+## Project Overview
 
-The main goals of this project are to:
+The goal of this project is to analyze operational and customer behavior patterns in an e-commerce platform.  
+The analysis focuses on understanding:
 
-- Analyze delivery performance and identify patterns in shipping times
-- Examine how product characteristics (such as weight and price) affect delivery duration
-- Evaluate seller performance and fulfillment efficiency
-- Understand customer purchasing behavior
-- Segment customers based on Recency, Frequency, and Monetary (RFM) metrics
+- Delivery performance and delays
+- Product category differences in shipping times
+- Seller performance variation
+- Customer purchasing behavior
+- Customer segmentation using RFM analysis and clustering
+
+These insights can help businesses improve logistics efficiency, optimize operations, and develop targeted marketing strategies.
+
+---
+
+## Key Analysis Areas
+
+### Delivery Performance
+The majority of orders are delivered within a reasonable timeframe, indicating generally efficient logistics operations. However, the distribution of delivery times shows that some orders experience significantly longer delays, suggesting opportunities to improve delivery consistency.
+
+### Product Characteristics and Delivery
+Product attributes such as category and weight appear to influence delivery times. Certain product types require longer shipping durations, likely due to handling complexity or logistics requirements.
+
+### Seller Performance
+Delivery times vary across sellers, indicating differences in fulfillment efficiency or geographic distribution. Identifying high-performing sellers may help improve overall platform performance.
+
+### Customer Purchasing Behavior
+Most customers in the dataset appear to be one-time buyers, suggesting that improving customer retention could increase repeat purchases and overall revenue.
+
+### Customer Segmentation
+Customer segmentation was performed using **RFM analysis (Recency, Frequency, Monetary value)** combined with **K-Means clustering**.  
+The clustering revealed four distinct customer groups with different purchasing behaviors, providing a foundation for targeted marketing strategies.
+
+---
+
+## Technologies Used
+
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Scikit-learn (K-Means clustering)  
+- Jupyter Notebook  
+
+---
+
+## Key Visualizations
+
+The project includes several visualizations to explore operational and customer insights:
+
+- Distribution of delivery times  
+- Product categories with longest delivery times  
+- Customer segmentation scatter plots  
+- Customer segment profile heatmaps  
+
+These visualizations help highlight patterns in logistics performance and customer behavior.
 
 ---
 
 ## Dataset
 
-The dataset used in this project is the **Brazilian Olist E-commerce dataset**.
+The dataset used in this project is the **Brazilian Olist E-Commerce Dataset**, available on Kaggle:
 
-Source:  
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-The dataset contains transactional information from a Brazilian e-commerce platform, including:
+The dataset contains information about:
 
-- Orders
-- Order items
-- Products
-- Customers
-- Sellers
-- Reviews
-- Payments
-- Geolocation data
-
----
-
-## Tools and Technologies
-
-The analysis was conducted using:
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
+- Orders  
+- Customers  
+- Products  
+- Sellers  
+- Payments  
+- Reviews  
+- Geolocation data  
 
 ---
 
-## Analysis Overview
+## Project Structure
 
-The project is structured in several stages:
-
-### 1. Data Exploration
-Initial exploration of the dataset to understand structure, relationships between tables, and data quality.
-
-### 2. Delivery Performance Analysis
-Evaluation of delivery times across orders to understand logistics efficiency and identify delays.
-
-### 3. Product and Category Analysis
-Investigation of how product characteristics such as weight, category, and price influence delivery duration.
-
-### 4. Seller Performance Analysis
-Assessment of delivery performance across different sellers to identify variations in fulfillment efficiency.
-
-### 5. Customer Behavior Analysis
-Examination of customer purchasing patterns and frequency of purchases.
-
-### 6. Customer Segmentation
-RFM analysis (Recency, Frequency, Monetary) was used to segment customers into behavioral groups using clustering techniques.
-
----
-
-## Key Insights
-
-- Most customers make only a single purchase, suggesting opportunities to improve customer retention.
-- Delivery times vary across product categories and sellers, indicating differences in logistics complexity and operational efficiency.
-- Some customers generate significantly higher spending, highlighting the importance of identifying and retaining high-value customers.
-- Customer segmentation reveals distinct groups such as high-value customers, loyal repeat buyers, recent customers, and inactive customers.
-
----
-
-## Project Notebook
-
-The full analysis can be found in the Jupyter notebook:
-
-`brazilian_ecommerce_delivery_and_customer_segmentation.ipynb`
-
----
-
-## Conclusion
-
-This analysis provides insights into both operational performance and customer behavior within the e-commerce platform. The findings can support data-driven decisions aimed at improving logistics efficiency, monitoring seller performance, and designing targeted marketing strategies to increase customer retention and long-term value.
